@@ -36,8 +36,7 @@ rum config-manager --default --set-enabled terra
 rum config-manager --default --set-enabled $(cat /usr/share/rakuos/rpmfusion-default-repos)
 
 ## Install packages
-rum install -y --skip-broken --skip-unavailable adw-gtk3-theme \
-  file-roller \
+rum install -y --skip-broken --skip-unavailable file-roller \
   fprintd-pam \
   gdm \
   gnome-backgrounds \
@@ -51,8 +50,6 @@ rum install -y --skip-broken --skip-unavailable adw-gtk3-theme \
   gnome-settings-daemon \
   gnome-shell \
   gnome-shell-extension-appindicator \
-  gnome-shell-extension-dash-to-dock \
-  gnome-shell-extension-no-overview \
   gnome-system-monitor \
   gnome-text-editor \
   gnome-tweaks \

@@ -140,8 +140,6 @@ cat >> /usr/share/rakuos/protected-packages.txt << 'EOF'
   xdg-desktop-portal-gtk
   xdg-user-dirs-gtk
   gnome-shell-extension-appindicator
-  gnome-shell-extension-no-overview
-  gnome-shell-extension-dash-to-dock
   gnome-browser-connector
   rakuos-welcome-gtk
   gnome-calculator
@@ -155,7 +153,6 @@ cat >> /usr/share/rakuos/protected-packages.txt << 'EOF'
   gnome-text-editor
   gnome-system-monitor
   file-roller
-  adw-gtk3-theme
   gvfs-nfs
   ibus-mozc
   ibus-unikey
