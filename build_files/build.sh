@@ -79,6 +79,11 @@ rum install -y --skip-broken --skip-unavailable file-roller \
   xdg-desktop-portal-gtk \
   xdg-user-dirs-gtk
 
+## The whole Colloid icon pack (every colorscheme and folder color, the Light
+## versions). rakuos-branding only brings Colloid and Colloid-Dark; the full
+## pack is opt-in on Origami, so it is installed here, per desktop image.
+rum install -y rakuos-icon-theme-full
+
 ## Remove packages
 rum remove -y gnome-software-rpm-ostree gnome-tour gnome-extensions-app
 
